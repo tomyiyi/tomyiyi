@@ -2,6 +2,8 @@
 
 独立 AI 系统工程师，常驻深圳。专注于 **AI Agent 工具链**、**多模态视觉排版引擎** 与 **macOS 原生轻量应用**。
 
+> **Hi, I'm Tom** — Independent AI Systems Engineer based in Shenzhen, building **AI Agent tooling**, **multimodal visual rendering engines**, and **native macOS hardware/productivity utilities**.
+
 📫 联系我：
 - GitHub：[@tomyiyi](https://github.com/tomyiyi)
 - 欢迎交流前沿 AI 产品架构、Agent 自动化落地与多模态内容工具。
@@ -28,5 +30,7 @@
 | [agnes-studio](https://github.com/tomyiyi/agnes-studio) | 五大商业排版架构 + 亚像素级中文排版 + 无头 Chrome 1 秒出图。 | [![GitHub Stars](https://img.shields.io/github/stars/tomyiyi/agnes-studio?style=flat&label=Stars)](https://github.com/tomyiyi/agnes-studio/stargazers) |
 | [ppt-studio](https://github.com/tomyiyi/ppt-studio) | 自动化 PPT 美化与多形态物料导出流水线，生图深度集成 Agnes。 | [![GitHub Stars](https://img.shields.io/github/stars/tomyiyi/ppt-studio?style=flat&label=Stars)](https://github.com/tomyiyi/ppt-studio/stargazers) |
 | [awesome-powerpoint](https://github.com/tomyiyi/awesome-powerpoint) | 精选 PowerPoint 工具、模板、插件、自动化脚本与设计资源合集。 | [![GitHub Stars](https://img.shields.io/github/stars/tomyiyi/awesome-powerpoint?style=flat&label=Stars)](https://github.com/tomyiyi/awesome-powerpoint/stargazers) |
+| [remote-buddy-xiaomi-enhanced](https://github.com/tomyiyi/remote-buddy-xiaomi-enhanced) | 小米语音遥控器 macOS 低延迟语音输入增强版：音频引擎预热 + 55ms 尾音调优（基于 GPLv3 上游深度增强）。 | [![GitHub Stars](https://img.shields.io/github/stars/tomyiyi/remote-buddy-xiaomi-enhanced?style=flat&label=Stars)](https://github.com/tomyiyi/remote-buddy-xiaomi-enhanced/stargazers) |
+| [google-remote-voice-mac-enhanced](https://github.com/tomyiyi/google-remote-voice-mac-enhanced) | Google Chromecast G9N9N 语音遥控器 macOS 增强版：附抓包取证与 5 个硬件坑实机排障报告。 | [![GitHub Stars](https://img.shields.io/github/stars/tomyiyi/google-remote-voice-mac-enhanced?style=flat&label=Stars)](https://github.com/tomyiyi/google-remote-voice-mac-enhanced/stargazers) |
 
 [查看更多开源项目 →](https://github.com/tomyiyi?tab=repositories)
